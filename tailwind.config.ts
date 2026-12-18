@@ -8,26 +8,22 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        display: ["var(--font-display)", "sans-serif"],
+        serif: ["var(--font-serif)", "Georgia", "serif"],
         sans: ["var(--font-sans)", "sans-serif"]
       },
       colors: {
-        pop: {
-          yellow: "#FFD600",
-          pink: "#FF2E88",
-          purple: "#7B2FFF",
-          blue: "#00C2FF",
-          green: "#00E676",
-          orange: "#FF6D00",
-          ink: "#0F0F0F",
-          cream: "#FFF8E7"
+        luxe: {
+          noir: "#141414",
+          charbon: "#1C1C1C",
+          or: "#C9A227",
+          champagne: "#F5EFE6",
+          ivoire: "#FBF9F4",
+          bordeaux: "#6B1F2A",
+          gris: "#8A8A8A"
         }
       },
-      boxShadow: {
-        hard: "6px 6px 0px 0px #0F0F0F",
-        "hard-sm": "4px 4px 0px 0px #0F0F0F",
-        "hard-pink": "6px 6px 0px 0px #FF2E88",
-        "hard-purple": "6px 6px 0px 0px #7B2FFF"
+      letterSpacing: {
+        noble: "0.35em"
       }
     }
   },

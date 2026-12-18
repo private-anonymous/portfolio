@@ -5,14 +5,14 @@ import { portfolio } from "@/content/portfolio";
 
 export default function Skills() {
   return (
-    <section id="skills" className="py-24 md:py-32 px-6 bg-pop-pink">
+    <section id="skills" className="py-24 md:py-32 px-6 bg-luxe-or">
       <div className="max-w-6xl mx-auto">
         <motion.h2
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.6 }}
-          className="font-display text-4xl md:text-5xl font-bold tracking-tight mb-16"
+          className="font-serif text-4xl md:text-5xl font-bold tracking-tight mb-16"
         >
           Compétences
         </motion.h2>
@@ -26,14 +26,14 @@ export default function Skills() {
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.6, delay: 0.1 * i }}
             >
-              <h3 className="text-xl font-display font-semibold mb-4 text-pop-purple">
+              <h3 className="text-xl font-serif font-semibold mb-4 text-luxe-bordeaux">
                 {skill.category}
               </h3>
               <ul className="space-y-3">
                 {skill.items.map((item) => (
                   <li
                     key={item}
-                    className="text-pop-ink/80 text-lg border-b border-pop-ink/10 pb-3"
+                    className="text-luxe-gris text-lg border-b border-luxe-or/20 pb-3"
                   >
                     {item}
                   </li>

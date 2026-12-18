@@ -1,18 +1,19 @@
 import type { Metadata } from "next";
-import { Unbounded, DM_Sans } from "next/font/google";
+import { Cormorant_Garamond, Jost } from "next/font/google";
 import "./globals.css";
 import { portfolio } from "@/content/portfolio";
 
-const display = Unbounded({
+const serif = Cormorant_Garamond({
   subsets: ["latin"],
-  variable: "--font-display",
-  weight: ["400", "600", "800", "900"]
+  variable: "--font-serif",
+  weight: ["300", "400", "500", "600", "700"],
+  style: ["normal", "italic"]
 });
 
-const sans = DM_Sans({
+const sans = Jost({
   subsets: ["latin"],
   variable: "--font-sans",
-  weight: ["400", "500", "700"]
+  weight: ["200", "300", "400", "500"]
 });
 
 export const metadata: Metadata = {
@@ -22,8 +23,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="fr" className={`${display.variable} ${sans.variable}`}>
-      <body className="font-sans bg-pop-cream text-pop-ink">{children}</body>
+    <html lang="fr" className={`${serif.variable} ${sans.variable}`}>
+      <body className="font-sans bg-luxe-ivoire text-luxe-noir">{children}</body>
     </html>
   );
 }

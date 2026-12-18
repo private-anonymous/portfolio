@@ -12,7 +12,7 @@ export default function About() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.6 }}
-          className="font-display text-4xl md:text-5xl font-bold tracking-tight mb-8"
+          className="font-serif text-4xl md:text-5xl font-bold tracking-tight mb-8"
         >
           {portfolio.about.heading}
         </motion.h2>
@@ -23,7 +23,7 @@ export default function About() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.6, delay: 0.1 * (i + 1) }}
-            className="text-lg md:text-xl text-pop-ink/80 leading-relaxed mb-6"
+            className="text-lg md:text-xl text-luxe-gris leading-relaxed mb-6"
           >
             {p}
           </motion.p>
@@ -33,7 +33,7 @@ export default function About() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.6, delay: 0.3 }}
-          className="text-pop-ink/60 text-sm mt-8"
+          className="text-luxe-gris text-sm mt-8"
         >
           📍 {portfolio.location}
         </motion.p>

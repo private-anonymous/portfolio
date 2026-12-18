@@ -5,14 +5,14 @@ import { portfolio } from "@/content/portfolio";
 
 export default function Experience() {
   return (
-    <section id="experience" className="py-24 md:py-32 px-6 bg-pop-green">
+    <section id="experience" className="py-24 md:py-32 px-6 bg-luxe-or">
       <div className="max-w-4xl mx-auto">
         <motion.h2
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.6 }}
-          className="font-display text-4xl md:text-5xl font-bold tracking-tight mb-16"
+          className="font-serif text-4xl md:text-5xl font-bold tracking-tight mb-16"
         >
           Expériences
         </motion.h2>
@@ -25,15 +25,15 @@ export default function Experience() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.6, delay: 0.1 * i }}
-              className="flex flex-col md:flex-row md:gap-10 border-l-2 border-pop-pink pl-6"
+              className="flex flex-col md:flex-row md:gap-10 border-l-2 border-luxe-or pl-6"
             >
               <div className="md:w-48 shrink-0 mb-2 md:mb-0">
-                <span className="text-sm text-pop-ink/70">{exp.period}</span>
+                <span className="text-sm text-luxe-gris">{exp.period}</span>
               </div>
               <div>
-                <h3 className="text-xl font-display font-semibold">{exp.role}</h3>
-                <p className="text-pop-purple text-sm font-medium mb-2">{exp.company}</p>
-                <p className="text-pop-ink/80 leading-relaxed">{exp.description}</p>
+                <h3 className="text-xl font-serif font-semibold">{exp.role}</h3>
+                <p className="text-luxe-bordeaux text-sm font-medium mb-2">{exp.company}</p>
+                <p className="text-luxe-gris leading-relaxed">{exp.description}</p>
               </div>
             </motion.div>
           ))}
