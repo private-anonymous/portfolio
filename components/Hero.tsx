@@ -49,7 +49,7 @@ export default function Hero() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 1.4, delay: 1.4 }}
-        className="font-serif italic text-xl md:text-2xl text-luxe-gris max-w-xl"
+        className="font-serif italic text-xl md:text-2xl text-luxe-noir/80 max-w-xl"
       >
         {portfolio.tagline}
       </motion.p>

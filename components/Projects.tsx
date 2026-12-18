@@ -21,12 +21,12 @@ export default function Projects() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="text-lg text-luxe-gris mb-16 max-w-2xl"
+          className="text-lg text-luxe-noir/80 mb-16 max-w-2xl"
         >
           Une sélection de projets qui illustrent ma vision de la communication.
         </motion.p>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 md:[grid md:grid-cols-2 lg:grid-cols-3 gap-8>*:nth-child(1)]:col-span-2 md:[grid md:grid-cols-2 lg:grid-cols-3 gap-8>*:nth-child(1)]:row-span-1 md:[grid md:grid-cols-2 lg:grid-cols-3 gap-8>*:nth-child(3)]:translate-y-8">
           {portfolio.projects.map((project, i) => (
             <motion.article
               key={project.title}
@@ -43,14 +43,14 @@ export default function Projects() {
               </div>
               <div className="p-6">
                 <h3 className="text-xl font-serif font-semibold mb-2">{project.title}</h3>
-                <p className="text-luxe-gris text-sm leading-relaxed mb-4">
+                <p className="text-luxe-noir/80 text-sm leading-relaxed mb-4">
                   {project.description}
                 </p>
                 <div className="flex flex-wrap gap-2">
                   {project.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="text-xs bg-luxe-ivoire text-luxe-gris px-3 py-1 rounded-full"
+                      className="text-xs bg-luxe-ivoire text-luxe-noir/80 px-3 py-1 rounded-full"
                     >
                       {tag}
                     </span>

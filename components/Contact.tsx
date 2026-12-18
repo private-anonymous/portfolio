@@ -21,7 +21,7 @@ export default function Contact() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="text-lg md:text-xl text-luxe-gris mb-10"
+          className="text-lg md:text-xl text-luxe-noir/80 mb-10"
         >
           Un projet, une question, une envie de collaborer ? Écris-moi.
         </motion.p>
@@ -52,7 +52,7 @@ export default function Contact() {
               href={social.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-luxe-gris hover:text-luxe-bordeaux text-sm transition-colors"
+              className="text-luxe-noir/80 hover:text-luxe-bordeaux text-sm transition-colors"
             >
               {social.name}
             </a>

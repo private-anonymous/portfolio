@@ -33,7 +33,7 @@ export default function Skills() {
                 {skill.items.map((item) => (
                   <li
                     key={item}
-                    className="text-luxe-gris text-lg border-b border-luxe-or/20 pb-3"
+                    className="text-luxe-noir/80 text-lg border-b border-luxe-or/20 pb-3"
                   >
                     {item}
                   </li>

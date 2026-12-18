@@ -40,7 +40,7 @@ export default function Navbar() {
             <li key={link.href}>
               <a
                 href={link.href}
-                className="text-[11px] uppercase tracking-noble text-luxe-noir/60 hover:text-luxe-or transition-colors duration-500"
+                className="text-[11px] uppercase tracking-noble text-luxe-noir/80 hover:text-luxe-or transition-colors duration-500"
               >
                 {link.label}
               </a>

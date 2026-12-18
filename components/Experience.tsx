@@ -28,12 +28,12 @@ export default function Experience() {
               className="flex flex-col md:flex-row md:gap-10 border-l-2 border-luxe-or pl-6"
             >
               <div className="md:w-48 shrink-0 mb-2 md:mb-0">
-                <span className="text-sm text-luxe-gris">{exp.period}</span>
+                <span className="text-sm text-luxe-noir/80">{exp.period}</span>
               </div>
               <div>
                 <h3 className="text-xl font-serif font-semibold">{exp.role}</h3>
                 <p className="text-luxe-bordeaux text-sm font-medium mb-2">{exp.company}</p>
-                <p className="text-luxe-gris leading-relaxed">{exp.description}</p>
+                <p className="text-luxe-noir/80 leading-relaxed">{exp.description}</p>
               </div>
             </motion.div>
           ))}
