@@ -12,7 +12,7 @@ export default function Skills() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.6 }}
-          className="text-4xl md:text-5xl font-bold tracking-tight mb-16"
+          className="font-display text-4xl md:text-5xl font-bold tracking-tight mb-16"
         >
           Compétences
         </motion.h2>
@@ -26,14 +26,14 @@ export default function Skills() {
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.6, delay: 0.1 * i }}
             >
-              <h3 className="text-xl font-semibold mb-4 text-apple-blue">
+              <h3 className="text-xl font-display font-semibold mb-4 text-kawaii-purple">
                 {skill.category}
               </h3>
               <ul className="space-y-3">
                 {skill.items.map((item) => (
                   <li
                     key={item}
-                    className="text-apple-dark/70 text-lg border-b border-apple-dark/10 pb-3"
+                    className="text-kawaii-ink/70 text-lg border-b border-kawaii-ink/10 pb-3"
                   >
                     {item}
                   </li>

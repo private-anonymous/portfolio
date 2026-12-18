@@ -8,13 +8,19 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        sans: ["-apple-system", "BlinkMacSystemFont", "SF Pro Display", "Segoe UI", "Roboto", "Helvetica Neue", "Arial", "sans-serif"]
+        display: ["var(--font-display)", "sans-serif"],
+        sans: ["var(--font-sans)", "sans-serif"]
       },
       colors: {
-        apple: {
-          gray: "#f5f5f7",
-          dark: "#1d1d1f",
-          blue: "#0071e3"
+        kawaii: {
+          purple: "#8B5CF6",
+          pink: "#EC4899",
+          orange: "#F97316",
+          yellow: "#FACC15",
+          mint: "#34D399",
+          sky: "#38BDF8",
+          cream: "#FFF7ED",
+          ink: "#2D1B4E"
         }
       }
     }

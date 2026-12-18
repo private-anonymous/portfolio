@@ -6,10 +6,12 @@ import Skills from "@/components/Skills";
 import Experience from "@/components/Experience";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import KawaiiFollower from "@/components/KawaiiFollower";
 
 export default function Home() {
   return (
     <main>
+      <KawaiiFollower />
       <Navbar />
       <Hero />
       <About />

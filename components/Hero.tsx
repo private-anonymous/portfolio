@@ -7,13 +7,29 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="min-h-screen flex flex-col items-center justify-center text-center px-6 bg-gradient-to-b from-apple-gray to-white relative overflow-hidden"
+      className="min-h-screen flex flex-col items-center justify-center text-center px-6 relative overflow-hidden"
     >
+      <motion.div
+        className="absolute -top-20 -left-20 w-72 h-72 rounded-full bg-kawaii-yellow/30 blur-3xl"
+        animate={{ scale: [1, 1.2, 1], x: [0, 30, 0] }}
+        transition={{ duration: 8, repeat: Infinity }}
+      />
+      <motion.div
+        className="absolute top-1/3 -right-20 w-80 h-80 rounded-full bg-kawaii-sky/30 blur-3xl"
+        animate={{ scale: [1.2, 1, 1.2], y: [0, -30, 0] }}
+        transition={{ duration: 10, repeat: Infinity }}
+      />
+      <motion.div
+        className="absolute bottom-0 left-1/3 w-64 h-64 rounded-full bg-kawaii-pink/20 blur-3xl"
+        animate={{ scale: [1, 1.3, 1] }}
+        transition={{ duration: 7, repeat: Infinity }}
+      />
+
       <motion.p
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.2 }}
-        className="text-apple-blue font-medium text-lg mb-4 tracking-wide"
+        className="font-display text-kawaii-pink font-semibold text-lg mb-4 tracking-wide uppercase"
       >
         {portfolio.title}
       </motion.p>
@@ -22,16 +38,18 @@ export default function Hero() {
         initial={{ opacity: 0, y: 40 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, delay: 0.4, ease: [0.22, 1, 0.36, 1] }}
-        className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-tight max-w-5xl"
+        className="font-display text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-tight max-w-5xl"
       >
-        {portfolio.name}
+        <span className="bg-gradient-to-r from-kawaii-purple via-kawaii-pink to-kawaii-orange bg-clip-text text-transparent">
+          {portfolio.name}
+        </span>
       </motion.h1>
 
       <motion.p
         initial={{ opacity: 0, y: 40 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, delay: 0.6, ease: [0.22, 1, 0.36, 1] }}
-        className="text-xl md:text-2xl text-apple-dark/60 mt-6 max-w-2xl leading-relaxed"
+        className="font-display text-xl md:text-2xl text-kawaii-ink/60 mt-6 max-w-2xl leading-relaxed"
       >
         {portfolio.tagline}
       </motion.p>
@@ -44,13 +62,13 @@ export default function Hero() {
       >
         <a
           href="#projects"
-          className="bg-apple-blue text-white px-6 py-3 rounded-full text-sm font-medium hover:bg-blue-700 transition-colors"
+          className="bg-gradient-to-r from-kawaii-purple to-kawaii-pink text-white px-6 py-3 rounded-full text-sm font-display font-semibold hover:opacity-90 transition-opacity shadow-lg shadow-kawaii-pink/30"
         >
-          Voir mes projets
+          Voir mes projets ✨
         </a>
         <a
           href="#contact"
-          className="border border-apple-dark/20 text-apple-dark px-6 py-3 rounded-full text-sm font-medium hover:bg-apple-dark hover:text-white transition-colors"
+          className="border-2 border-kawaii-purple/30 text-kawaii-ink px-6 py-3 rounded-full text-sm font-display font-semibold hover:bg-kawaii-purple hover:text-white hover:border-kawaii-purple transition-colors"
         >
           Me contacter
         </a>
@@ -65,9 +83,9 @@ export default function Hero() {
         <motion.div
           animate={{ y: [0, 8, 0] }}
           transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}
-          className="w-6 h-10 border-2 border-apple-dark/30 rounded-full flex justify-center pt-2"
+          className="w-6 h-10 border-2 border-kawaii-ink/30 rounded-full flex justify-center pt-2"
         >
-          <div className="w-1 h-2 bg-apple-dark/40 rounded-full" />
+          <div className="w-1 h-2 bg-kawaii-pink rounded-full" />
         </motion.div>
       </motion.div>
     </section>
