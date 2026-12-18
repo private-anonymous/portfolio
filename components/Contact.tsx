@@ -5,7 +5,7 @@ import { portfolio } from "@/content/portfolio";
 
 export default function Contact() {
   return (
-    <section id="contact" className="py-24 md:py-32 px-6 bg-white">
+    <section id="contact" className="py-24 md:py-32 px-6 bg-pop-yellow">
       <div className="max-w-3xl mx-auto text-center">
         <motion.h2
           initial={{ opacity: 0, y: 30 }}
@@ -21,7 +21,7 @@ export default function Contact() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="text-lg md:text-xl text-kawaii-ink/60 mb-10"
+          className="text-lg md:text-xl text-pop-ink/80 mb-10"
         >
           Un projet, une question, une envie de collaborer ? Écris-moi.
         </motion.p>
@@ -33,7 +33,7 @@ export default function Contact() {
         >
           <a
             href={`mailto:${portfolio.email}`}
-            className="inline-block bg-gradient-to-r from-kawaii-purple to-kawaii-pink text-white text-lg px-8 py-4 rounded-full font-medium hover:opacity-90 transition-colors"
+            className="inline-block bg-gradient-to-r from-pop-purple to-pop-pink text-white text-lg px-8 py-4 rounded-full font-medium hover:opacity-90 transition-colors"
           >
             {portfolio.email}
           </a>
@@ -52,7 +52,7 @@ export default function Contact() {
               href={social.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-kawaii-ink/50 hover:text-kawaii-purple text-sm transition-colors"
+              className="text-pop-ink/70 hover:text-pop-purple text-sm transition-colors"
             >
               {social.name}
             </a>

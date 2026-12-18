@@ -5,7 +5,7 @@ import { portfolio } from "@/content/portfolio";
 
 export default function Skills() {
   return (
-    <section id="skills" className="py-24 md:py-32 px-6 bg-white">
+    <section id="skills" className="py-24 md:py-32 px-6 bg-pop-pink">
       <div className="max-w-6xl mx-auto">
         <motion.h2
           initial={{ opacity: 0, y: 30 }}
@@ -26,14 +26,14 @@ export default function Skills() {
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.6, delay: 0.1 * i }}
             >
-              <h3 className="text-xl font-display font-semibold mb-4 text-kawaii-purple">
+              <h3 className="text-xl font-display font-semibold mb-4 text-pop-purple">
                 {skill.category}
               </h3>
               <ul className="space-y-3">
                 {skill.items.map((item) => (
                   <li
                     key={item}
-                    className="text-kawaii-ink/70 text-lg border-b border-kawaii-ink/10 pb-3"
+                    className="text-pop-ink/80 text-lg border-b border-pop-ink/10 pb-3"
                   >
                     {item}
                   </li>

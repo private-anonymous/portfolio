@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, DM_Sans } from "next/font/google";
+import { Unbounded, DM_Sans } from "next/font/google";
 import "./globals.css";
 import { portfolio } from "@/content/portfolio";
 
-const display = Space_Grotesk({
+const display = Unbounded({
   subsets: ["latin"],
   variable: "--font-display",
-  weight: ["400", "500", "600", "700"]
+  weight: ["400", "600", "800", "900"]
 });
 
 const sans = DM_Sans({
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="fr" className={`${display.variable} ${sans.variable}`}>
-      <body className="font-sans bg-kawaii-cream text-kawaii-ink">{children}</body>
+      <body className="font-sans bg-pop-cream text-pop-ink">{children}</body>
     </html>
   );
 }
