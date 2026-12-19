@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef } from "react";
-import { motion, useScroll, useTransform, useSpring } from "framer-motion";
+import { motion, useScroll, useTransform, useSpring, type MotionValue } from "framer-motion";
 import Hero from "./Hero";
 import ProjectSlide from "./ProjectSlide";
 import Superpower from "./Superpower";
@@ -55,7 +55,7 @@ export default function HorizontalSite() {
   );
 }
 
-function SlideBox({ active, index, children }: { active: any; index: number; children: React.ReactNode }) {
+function SlideBox({ active, index, children }: { active: MotionValue<number>; index: number; children: React.ReactNode }) {
   const N = slides.length;
   const center = useTransform(active, (a) => Math.abs(a - index));
   const scale = useTransform(center, [0, 1, 2], [1, 0.93, 0.88]);
@@ -72,7 +72,7 @@ function SlideBox({ active, index, children }: { active: any; index: number; chi
   );
 }
 
-function SlideDot({ index, progress, label, total }: { index: number; progress: any; label: string; total: number }) {
+function SlideDot({ index, progress, label, total }: { index: number; progress: MotionValue<number>; label: string; total: number }) {
   const start = index / total;
   const end = (index + 1) / total;
   const scale = useTransform(progress, [start, (start + end) / 2, end], [1, 1.8, 1]);
