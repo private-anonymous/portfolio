@@ -68,8 +68,8 @@ function Slide({ index, active, children }: { index: number; active: MotionValue
 }
 
 function Dot({ index, active }: { index: number; active: MotionValue<number> }) {
-  const isActive = useTransform(active, (a) => (Math.round(a) === index ? 1 : 0));
-  const scale = useTransform(isActive, [0, 1], [1, 1.9]);
-  const bg = useTransform(isActive, [0, 1], ["rgba(10,10,10,0.25)", "#4F46E5"]);
-  return <motion.span style={{ scale, backgroundColor: bg }} className="w-2 h-2 rounded-full" />;
+  const dist = useTransform(active, (a: number) => Math.abs(Math.round(a) - index));
+  const scale = useTransform(dist, [0, 1, 2], [1.9, 1, 1]);
+  const opacity = useTransform(dist, [0, 1, 2], [1, 0.35, 0.35]);
+  return <motion.span style={{ scale, opacity }} className="w-2 h-2 rounded-full bg-accent" />;
 }
