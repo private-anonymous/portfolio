@@ -2,7 +2,6 @@
 
 import { motion } from "framer-motion";
 import { portfolio } from "@/content/portfolio";
-import LoremFiller from "./LoremFiller";
 
 export default function About() {
   return (
@@ -13,7 +12,7 @@ export default function About() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7 }}
-          className="text-3xl md:text-5xl font-extrabold tracking-tighter mb-10"
+          className="text-3xl md:text-6xl font-extrabold tracking-tighter mb-10"
         >
           {portfolio.about.heading}
         </motion.h2>
@@ -29,7 +28,6 @@ export default function About() {
             {p}
           </motion.p>
         ))}
-        <div className="mt-10 flex-1"><LoremFiller /></div>
       </div>
     </section>
   );

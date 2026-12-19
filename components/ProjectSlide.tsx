@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Link from "next/link";
 import CountUp from "./CountUp";
 import LoremFiller from "./LoremFiller";
 import { portfolio } from "@/content/portfolio";
@@ -38,7 +39,7 @@ export default function ProjectSlide({ project, index }: { project: typeof portf
               whileInView={{ x: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-              className="text-3xl md:text-7xl font-extrabold tracking-tighter mb-8"
+              className="text-3xl md:text-6xl font-extrabold tracking-tighter mb-8"
             >
               {project.title}
             </motion.h2>
@@ -72,6 +73,7 @@ export default function ProjectSlide({ project, index }: { project: typeof portf
             <a href="#contact" className="text-sm font-medium underline underline-offset-4 hover:text-accent transition-colors">
               Comment j'ai fait
             </a>
+            <Link href={`/slide/project-${index}`} className="text-xs text-mute underline underline-offset-4 hover:text-accent">Page dédiée ↗</Link>
           </motion.div>
         </div>
         <motion.div

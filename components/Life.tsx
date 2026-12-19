@@ -2,7 +2,6 @@
 
 import { motion } from "framer-motion";
 import { portfolio } from "@/content/portfolio";
-import LoremFiller from "./LoremFiller";
 
 export default function Life() {
   return (
@@ -13,7 +12,7 @@ export default function Life() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7 }}
-          className="text-3xl md:text-5xl font-extrabold tracking-tighter mb-10"
+          className="text-3xl md:text-6xl font-extrabold tracking-tighter mb-10"
         >
           {portfolio.life.heading.split("about me")[0]}
           <span className="text-mute">{portfolio.life.heading.split("about me")[1] || "sur moi"}</span>
@@ -29,7 +28,6 @@ export default function Life() {
             <li key={fact} className="text-lg text-ink/80 border-b border-line pb-4">{fact}</li>
           ))}
         </motion.ul>
-        <div className="mt-10 flex-1"><LoremFiller /></div>
       </div>
     </section>
   );
