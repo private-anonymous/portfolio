@@ -1,9 +1,11 @@
 export const portfolio = {
   name: "Alex Martin",
   title: "Communicant Digital & Créatif",
-  tagline: "Je raconte des histoires qui marquent les esprits.",
+  tagline: "Des histoires qui convertissent, à la vitesse de l'IA.",
   email: "alex.martin@email.com",
   location: "Paris, France",
+  headline: "De l'hypothèse au KPI, à la vitesse de l'IA.",
+  role: "Communicant Digital · Lean UX, Growth, IA",
   about: {
     heading: "Bonjour, moi c'est Alex.",
     paragraphs: [
@@ -18,20 +20,29 @@ export const portfolio = {
   ],
   projects: [
     {
-      title: "Refonte marque — Café Luna",
-      description: "Identité visuelle complète, stratégie social media et lancement de la nouvelle gamme de cafés bio. +180% d'engagement en 3 mois.",
+      title: "Café Luna",
+      type: "B2C · Startup",
+      kpi: "+180%",
+      kpiLabel: "d'engagement en 3 mois",
+      description: "Refonte de l'identité visuelle et stratégie social media pour le lancement d'une gamme de cafés bio. Discovery hebdomadaire, segment clair, zéro feature creep.",
       image: "/images/project-1.jpg",
       tags: ["Branding", "Social Media", "Stratégie"]
     },
     {
-      title: "Campagne digitale — EcoStart",
-      description: "Conception d'une campagne 100% digitale pour une startup green tech. Landing page, ads et contenu vidéo. 50K impressions en 1 mois.",
+      title: "EcoStart",
+      type: "B2E",
+      kpi: "50K",
+      kpiLabel: "impressions en 1 mois",
+      description: "Campagne 100% digitale pour une startup green tech : landing page, ads et contenu vidéo. KYC optimisé dès le premier sprint.",
       image: "/images/project-2.jpg",
       tags: ["Campagne", "Content", "Ads"]
     },
     {
-      title: "Communication interne — NovaCorp",
-      description: "Mise en place d'une stratégie de communication interne : newsletter, intranet et événements. +95% de satisfaction collaborateurs.",
+      title: "NovaCorp",
+      type: "B2B · B2E",
+      kpi: "+95%",
+      kpiLabel: "de satisfaction collaborateurs",
+      description: "Communication interne : newsletter, intranet et événements. J'ai trouvé pourquoi les gens partaient, puis lancé une dynamique qui reste.",
       image: "/images/project-3.jpg",
       tags: ["Interne", "Newsletter", "Événementiel"]
     }
@@ -41,6 +52,21 @@ export const portfolio = {
     { category: "Création", items: ["Copywriting", "Direction artistique", "Vidéo / Motion", "Photographie"] },
     { category: "Digital", items: ["Social Media", "SEO / SEA", "Email marketing", "Analytics"] }
   ],
+  superpower: {
+    heading: "Mon super-pouvoir",
+    kpi: "Discovery rapide propulsée par l'IA",
+    description: "Je coupe ce qui ne fait pas bouger les métriques et je trouve ce qui marche, vite.",
+    tools: ["Claude, ChatGPT", "Figma", "Notion, Miro", "Tally, Typeform", "Tableau, Amplitude", "Linear, Jira"]
+  },
+  life: {
+    heading: "Quelques faits sur moi",
+    facts: [
+      "📍 Vit à Paris, France",
+      "💼 5 ans d'expérience en agence et startup",
+      "☕ Accro au café filtre",
+      "🎯 Fan de chiffres et de beaux tableaux de bord"
+    ]
+  },
   experiences: [
     {
       role: "Responsable Communication",

@@ -1,0 +1,51 @@
+"use client";
+
+import { motion } from "framer-motion";
+import { portfolio } from "@/content/portfolio";
+
+export default function Superpower() {
+  const s = portfolio.superpower;
+  return (
+    <section id="superpower" className="py-24 md:py-32 px-6 bg-paper border-t border-line">
+      <div className="max-w-5xl mx-auto">
+        <motion.p
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          className="text-mute text-base mb-8"
+        >
+          {s.heading}
+        </motion.p>
+        <motion.h2
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7 }}
+          className="text-4xl md:text-6xl font-extrabold tracking-tighter leading-tight max-w-3xl"
+        >
+          {s.kpi}
+        </motion.h2>
+        <motion.p
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7, delay: 0.15 }}
+          className="text-lg text-mute mt-6 max-w-xl leading-relaxed"
+        >
+          {s.description}
+        </motion.p>
+        <motion.ul
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7, delay: 0.3 }}
+          className="flex flex-wrap gap-x-8 gap-y-3 mt-10 text-mute"
+        >
+          {s.tools.map((tool) => (
+            <li key={tool} className="text-sm">• {tool}</li>
+          ))}
+        </motion.ul>
+      </div>
+    </section>
+  );
+}

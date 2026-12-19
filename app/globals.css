@@ -9,15 +9,11 @@ html {
 body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background: #FBF9F4;
+  background: #FAFAF8;
+  color: #0A0A0A;
 }
 
 ::selection {
-  background: #C9A227;
-  color: #FBF9F4;
-}
-
-.gold-line {
-  background: linear-gradient(90deg, transparent, #C9A227, transparent);
-  height: 1px;
+  background: #4F46E5;
+  color: #FAFAF8;
 }

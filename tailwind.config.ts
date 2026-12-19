@@ -8,22 +8,14 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        serif: ["var(--font-serif)", "Georgia", "serif"],
-        sans: ["var(--font-sans)", "sans-serif"]
+        sans: ["var(--font-sans)", "-apple-system", "sans-serif"]
       },
       colors: {
-        luxe: {
-          noir: "#141414",
-          charbon: "#1C1C1C",
-          or: "#C9A227",
-          champagne: "#F5EFE6",
-          ivoire: "#FBF9F4",
-          bordeaux: "#6B1F2A",
-          gris: "#8A8A8A"
-        }
-      },
-      letterSpacing: {
-        noble: "0.35em"
+        ink: "#0A0A0A",
+        paper: "#FAFAF8",
+        mute: "#6B7280",
+        accent: "#4F46E5",
+        line: "#E5E5E0"
       }
     }
   },

@@ -1,19 +1,19 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Jost } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 import { portfolio } from "@/content/portfolio";
 
-const serif = Cormorant_Garamond({
+const serif = Inter({
   subsets: ["latin"],
   variable: "--font-serif",
-  weight: ["300", "400", "500", "600", "700"],
-  style: ["normal", "italic"]
+  weight: ["400", "500", "600", "700", "800", "900"],
+  
 });
 
-const sans = Jost({
+const sans = Inter({
   subsets: ["latin"],
   variable: "--font-sans",
-  weight: ["200", "300", "400", "500"]
+  weight: ["400", "500"]
 });
 
 export const metadata: Metadata = {
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="fr" className={`${serif.variable} ${sans.variable}`}>
-      <body className="font-sans bg-luxe-ivoire text-luxe-noir">{children}</body>
+      <body className="font-sans bg-paper text-ink">{children}</body>
     </html>
   );
 }
