@@ -1,12 +1,17 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, useScroll, useTransform } from "framer-motion";
 import { portfolio } from "@/content/portfolio";
 
 export default function Hero() {
+  const { scrollYProgress } = useScroll();
+  const yTitle = useTransform(scrollYProgress, [0, 0.5], [0, -80]);
+  const opacity = useTransform(scrollYProgress, [0, 0.4], [1, 0]);
+
   return (
     <section id="hero" className="min-h-[90vh] flex flex-col justify-center px-6 bg-paper">
       <div className="max-w-5xl mx-auto w-full pt-24">
+        <motion.div style={{ y: yTitle, opacity }}>
         <motion.p
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
@@ -46,6 +51,7 @@ export default function Hero() {
           <a href="#contact" className="text-sm font-medium text-mute underline underline-offset-4 hover:text-ink transition-colors">
             Mon CV
           </a>
+        </motion.div>
         </motion.div>
       </div>
     </section>

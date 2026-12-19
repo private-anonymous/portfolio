@@ -7,10 +7,12 @@ import Life from "@/components/Life";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import KawaiiFollower from "@/components/KawaiiFollower";
+import ScrollProgress from "@/components/ScrollProgress";
 
 export default function Home() {
   return (
     <main>
+      <ScrollProgress />
       <KawaiiFollower />
       <Navbar />
       <Hero />
