@@ -32,7 +32,9 @@ export default function HorizontalSite() {
         <motion.div style={{ x }} className="flex h-full w-max">
           <div className="w-screen h-full shrink-0 overflow-hidden"><Hero /></div>
           {portfolio.projects.map((p, i) => (
-            <div key={i} className="w-screen h-full shrink-0 overflow-hidden"><ProjectSlide project={p} index={i} /></div>
+            <div key={i} className="w-screen h-full shrink-0 overflow-hidden">
+              <ProjectSlide project={p} index={i} />
+            </div>
           ))}
           <div className="w-screen h-full shrink-0 overflow-hidden"><Superpower /></div>
           <div className="w-screen h-full shrink-0 overflow-hidden"><About /></div>

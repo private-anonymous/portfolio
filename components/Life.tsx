@@ -2,31 +2,31 @@
 
 import { motion } from "framer-motion";
 import { portfolio } from "@/content/portfolio";
+import Slide from "./Slide";
 
 export default function Life() {
   return (
-    <section className="w-full h-full flex items-center justify-center px-5 md:px-24 bg-paper overflow-hidden">
-      <div className="max-w-6xl w-full w-full">
-        <motion.h2
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.7 }}
-          className="text-3xl md:text-6xl font-extrabold tracking-tighter mb-10"
-        >
-          {portfolio.life.heading.split("about me")[0]}
-          <span className="text-mute">{portfolio.life.heading.split("about me")[1] || "sur moi"}</span>
-        </motion.h2>
-        <motion.ul
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.7, delay: 0.15 }}
-          className="space-y-4"
-        >
-          {portfolio.life.facts.map((fact) => (
-            <li key={fact} className="text-base md:text-lg text-ink/80 border-b border-line pb-4">{fact}</li>
-          ))}
-        </motion.ul>
-      </div>
-    </section>
+    <Slide>
+      <motion.h2
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 0.7 }}
+        className="text-3xl md:text-6xl font-extrabold tracking-tighter mb-10"
+      >
+        Quelques faits sur moi
+      </motion.h2>
+      <motion.ul
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 0.7, delay: 0.15 }}
+        className="space-y-4"
+      >
+        {portfolio.life.facts.map((fact) => (
+          <li key={fact} className="text-base md:text-lg text-ink/80 border-b border-line pb-4">
+            {fact}
+          </li>
+        ))}
+      </motion.ul>
+    </Slide>
   );
 }
