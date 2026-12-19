@@ -8,7 +8,7 @@ export default function Superpower() {
   const s = portfolio.superpower;
   return (
     <section id="superpower" className="w-full h-full flex items-center px-5 md:px-24 bg-paper overflow-hidden">
-      <div className="max-w-6xl w-full h-full flex flex-col justify-start md:justify-center pt-24 pb-6 md:py-10">
+      <div className="max-w-6xl w-full h-full flex flex-col justify-center pt-20 pb-6 md:py-10">
         <motion.p
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
