@@ -43,7 +43,7 @@ export default function HorizontalSite() {
           <div className="w-screen h-full shrink-0 overflow-hidden"><Contact /></div>
         </motion.div>
 
-        <div className="absolute bottom-5 left-1/2 -translate-x-1/2 flex gap-2.5 z-50">
+        <div className="absolute bottom-16 md:bottom-6 left-1/2 -translate-x-1/2 flex gap-2.5 z-50">
           {slideIds.map((id, i) => (
             <Dot key={id} index={i} progress={scrollYProgress} />
           ))}
