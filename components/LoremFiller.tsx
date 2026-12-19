@@ -6,12 +6,12 @@ const paragraphs = [
   "At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident.",
   "Similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga. Et harum quidem rerum facilis est et expedita distinctio.",
   "Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus.",
-  "Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Itaque earum rerum hic tenetur a sapiente delectus."
+  "Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae."
 ];
 
 export default function LoremFiller() {
   return (
-    <div className="flex-1 space-y-5 text-mute leading-relaxed text-base md:text-lg">
+    <div className="flex-1 space-y-5 text-mute leading-relaxed text-sm md:text-base leading-relaxed">
       {paragraphs.map((p, i) => (
         <p key={i}>{p}</p>
       ))}
