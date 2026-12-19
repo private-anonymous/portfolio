@@ -1,5 +1,5 @@
 export const portfolio = {
-  name: "Lorem Ipsum",
+  name: "Sophie's Portfolio",
   title: "Dolor Sit Amet · Consectetur",
   tagline: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
   email: "alex.martin@email.com",
