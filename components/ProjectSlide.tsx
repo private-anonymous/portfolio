@@ -52,6 +52,11 @@ export default function ProjectSlide({ project, index, standalone = false }: { p
       <div className="mt-8 text-5xl md:text-7xl font-extrabold tracking-tighter text-ink/90 whitespace-nowrap">
         <CountUp value={kpi.value} prefix={kpi.prefix} suffix={kpi.suffix} />
       </div>
+      {project.image && (
+        <div className="mt-10 rounded-2xl overflow-hidden border border-line">
+          <img src={project.image} alt={project.title} className="w-full max-h-[50vh] object-cover" />
+        </div>
+      )}
     </Slide>
   );
 }

@@ -18,6 +18,7 @@ export const portfolio = {
   projects: [
     {
       title: "Café Luna",
+      image: "/images/cas-1.gif",
       type: "B2C · Startup",
       kpi: "+180%",
       kpiLabel: "lorem ipsum dolor",
