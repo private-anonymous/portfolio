@@ -9,7 +9,7 @@ export default function Life() {
       <div className="max-w-6xl w-full w-full">
         <motion.h2
           initial={{ opacity: 0 }}
-          animate={{ opacity: 1, y: 0 }}
+          animate={{ opacity: 1 }}
           transition={{ duration: 0.7 }}
           className="text-3xl md:text-6xl font-extrabold tracking-tighter mb-10"
         >

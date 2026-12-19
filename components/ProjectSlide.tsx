@@ -25,8 +25,8 @@ export default function ProjectSlide({ project, index }: { project: typeof portf
         <div className="grid md:grid-cols-2 gap-12 items-center">
         <div>
           <motion.p
-            initial={{ opacity: 0, x: -30 }}
-            animate={{ opacity: 1, x: 0, y: 0, scale: 1 }}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
             transition={{ duration: 0.6 }}
             className="text-sm text-mute mb-3"
           >
@@ -35,7 +35,7 @@ export default function ProjectSlide({ project, index }: { project: typeof portf
           <div className="overflow-hidden">
             <motion.h2
               initial={{ x: "-100%" }}
-              animate={{ opacity: 1, x: 0, y: 0, scale: 1 }}
+              animate={{ opacity: 1 }}
               transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
               className="text-3xl md:text-6xl font-extrabold tracking-tighter mb-8"
             >
@@ -43,8 +43,8 @@ export default function ProjectSlide({ project, index }: { project: typeof portf
             </motion.h2>
           </div>
           <motion.p
-            initial={{ opacity: 0, x: -20 }}
-            animate={{ opacity: 1, x: 0, y: 0, scale: 1 }}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-xl text-ink/80 mb-3 font-medium"
           >
@@ -52,8 +52,8 @@ export default function ProjectSlide({ project, index }: { project: typeof portf
             <span className="text-mute font-normal"> {project.kpiLabel}</span>
           </motion.p>
           <motion.p
-            initial={{ opacity: 0, x: -20 }}
-            animate={{ opacity: 1, x: 0, y: 0, scale: 1 }}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.3 }}
             className="text-mute leading-relaxed max-w-md mb-8"
           >
@@ -61,7 +61,7 @@ export default function ProjectSlide({ project, index }: { project: typeof portf
           </motion.p>
           <motion.div
             initial={{ opacity: 0 }}
-            animate={{ opacity: 1, x: 0, y: 0, scale: 1 }}
+            animate={{ opacity: 1 }}
             transition={{ duration: 0.5, delay: 0.4 }}
             className="flex gap-5"
           >
@@ -72,8 +72,8 @@ export default function ProjectSlide({ project, index }: { project: typeof portf
           </motion.div>
         </div>
         <motion.div
-          initial={{ opacity: 0, scale: 0.85, x: 60 }}
-          animate={{ opacity: 1, x: 0, y: 0, scale: 1 }}
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
           className="hidden md:flex justify-end"
         >

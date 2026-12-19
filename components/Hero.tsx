@@ -10,8 +10,8 @@ export default function Hero() {
       <div className="max-w-6xl">
         <div>
         <motion.p
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
           transition={{ duration: 0.6 }}
           className="text-mute text-base md:text-lg mb-8"
         >
@@ -19,8 +19,8 @@ export default function Hero() {
         </motion.p>
 
         <motion.h1
-          initial={{ opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
           transition={{ duration: 0.7, delay: 0.15 }}
           className="text-4xl md:text-8xl lg:text-9xl font-extrabold tracking-tighter leading-[0.95]"
         >
@@ -28,8 +28,8 @@ export default function Hero() {
         </motion.h1>
 
         <motion.p
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
           transition={{ duration: 0.7, delay: 0.3 }}
           className="text-xl md:text-2xl text-mute mt-6 font-medium"
         >

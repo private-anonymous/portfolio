@@ -8,7 +8,7 @@ export default function Contact() {
     <section id="contact" className="w-full h-full flex flex-col items-center justify-center px-8 bg-paper text-center">
       <motion.h2
         initial={{ opacity: 0 }}
-        animate={{ opacity: 1, y: 0 }}
+        animate={{ opacity: 1 }}
         transition={{ duration: 0.8 }}
         className="text-3xl md:text-6xl font-extrabold tracking-tighter mb-8"
       >
