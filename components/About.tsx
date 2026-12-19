@@ -2,11 +2,12 @@
 
 import { motion } from "framer-motion";
 import { portfolio } from "@/content/portfolio";
+import LoremFiller from "./LoremFiller";
 
 export default function About() {
   return (
     <section id="about" className="w-full h-full flex items-center px-8 md:px-24 bg-paper">
-      <div className="max-w-3xl mx-auto">
+      <div className="max-w-3xl mx-auto h-full flex flex-col justify-center py-10">
         <motion.h2
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -28,6 +29,7 @@ export default function About() {
             {p}
           </motion.p>
         ))}
+        <div className="mt-10 flex-1"><LoremFiller /></div>
       </div>
     </section>
   );

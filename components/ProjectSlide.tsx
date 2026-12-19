@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import CountUp from "./CountUp";
+import LoremFiller from "./LoremFiller";
 import { portfolio } from "@/content/portfolio";
 
 function parseKpi(kpi: string) {
@@ -19,7 +20,8 @@ export default function ProjectSlide({ project, index }: { project: typeof portf
   const kpi = parseKpi(project.kpi);
   return (
     <section className="w-full h-full flex items-center px-8 md:px-24 bg-paper">
-      <div className="max-w-6xl mx-auto w-full grid md:grid-cols-2 gap-12 items-center">
+      <div className="max-w-6xl mx-auto w-full h-full flex flex-col justify-center py-10">
+        <div className="grid md:grid-cols-2 gap-12 items-center">
         <div>
           <motion.p
             initial={{ opacity: 0, x: -30 }}
@@ -83,6 +85,8 @@ export default function ProjectSlide({ project, index }: { project: typeof portf
             <CountUp value={kpi.value} prefix={kpi.prefix} suffix={kpi.suffix} />
           </span>
         </motion.div>
+        </div>
+        <div className="mt-10"><LoremFiller /></div>
       </div>
     </section>
   );

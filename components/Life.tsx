@@ -2,11 +2,12 @@
 
 import { motion } from "framer-motion";
 import { portfolio } from "@/content/portfolio";
+import LoremFiller from "./LoremFiller";
 
 export default function Life() {
   return (
     <section className="w-full h-full flex items-center px-8 md:px-24 bg-paper border-l border-line">
-      <div className="max-w-6xl w-full">
+      <div className="max-w-6xl w-full h-full flex flex-col justify-center py-10">
         <motion.h2
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -28,6 +29,7 @@ export default function Life() {
             <li key={fact} className="text-lg text-ink/80 border-b border-line pb-4">{fact}</li>
           ))}
         </motion.ul>
+        <div className="mt-10 flex-1"><LoremFiller /></div>
       </div>
     </section>
   );

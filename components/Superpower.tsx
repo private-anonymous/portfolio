@@ -2,12 +2,13 @@
 
 import { motion } from "framer-motion";
 import { portfolio } from "@/content/portfolio";
+import LoremFiller from "./LoremFiller";
 
 export default function Superpower() {
   const s = portfolio.superpower;
   return (
     <section id="superpower" className="w-full h-full flex items-center px-8 md:px-24 bg-paper">
-      <div className="max-w-6xl w-full">
+      <div className="max-w-6xl w-full h-full flex flex-col justify-center py-10">
         <motion.p
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
@@ -45,6 +46,7 @@ export default function Superpower() {
             <li key={tool} className="text-sm">• {tool}</li>
           ))}
         </motion.ul>
+        <div className="mt-10 flex-1"><LoremFiller /></div>
       </div>
     </section>
   );
