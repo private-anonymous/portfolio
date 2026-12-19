@@ -9,7 +9,7 @@ export default function Hero() {
   const opacity = useTransform(scrollYProgress, [0, 0.4], [1, 0]);
 
   return (
-    <section id="hero" className="w-full h-full flex flex-col justify-center px-5 md:px-24 bg-paper">
+    <section id="hero" className="w-full h-full flex flex-col justify-center px-5 md:px-24 bg-paper overflow-hidden">
       <div className="max-w-6xl">
         <motion.div style={{ y: yTitle, opacity }}>
         <motion.p
@@ -25,7 +25,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.15 }}
-          className="text-6xl md:text-8xl lg:text-9xl font-extrabold tracking-tighter leading-[0.95]"
+          className="text-4xl md:text-8xl lg:text-9xl font-extrabold tracking-tighter leading-[0.95]"
         >
           {portfolio.name}
         </motion.h1>

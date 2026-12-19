@@ -11,7 +11,7 @@ export default function Contact() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.8 }}
-        className="text-5xl md:text-7xl font-extrabold tracking-tighter mb-8"
+        className="text-4xl md:text-7xl font-extrabold tracking-tighter mb-8"
       >
         On en parle…
       </motion.h2>

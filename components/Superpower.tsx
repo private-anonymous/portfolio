@@ -7,7 +7,7 @@ import LoremFiller from "./LoremFiller";
 export default function Superpower() {
   const s = portfolio.superpower;
   return (
-    <section id="superpower" className="w-full h-full flex items-center px-5 md:px-24 bg-paper">
+    <section id="superpower" className="w-full h-full flex items-center px-5 md:px-24 bg-paper overflow-hidden">
       <div className="max-w-6xl w-full h-full flex flex-col justify-center py-6 md:py-10">
         <motion.p
           initial={{ opacity: 0 }}
@@ -22,7 +22,7 @@ export default function Superpower() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7 }}
-          className="text-4xl md:text-6xl font-extrabold tracking-tighter leading-tight max-w-3xl"
+          className="text-3xl md:text-6xl font-extrabold tracking-tighter leading-tight max-w-3xl"
         >
           {s.kpi}
         </motion.h2>

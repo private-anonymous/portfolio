@@ -19,7 +19,7 @@ function parseKpi(kpi: string) {
 export default function ProjectSlide({ project, index }: { project: typeof portfolio.projects[0]; index: number }) {
   const kpi = parseKpi(project.kpi);
   return (
-    <section className="w-full h-full flex items-center px-5 md:px-24 bg-paper">
+    <section className="w-full h-full flex items-center px-5 md:px-24 bg-paper overflow-hidden">
       <div className="max-w-6xl mx-auto w-full h-full flex flex-col justify-center py-6 md:py-10">
         <div className="grid md:grid-cols-2 gap-12 items-center">
         <div>
@@ -38,7 +38,7 @@ export default function ProjectSlide({ project, index }: { project: typeof portf
               whileInView={{ x: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-              className="text-5xl md:text-7xl font-extrabold tracking-tighter mb-8"
+              className="text-3xl md:text-7xl font-extrabold tracking-tighter mb-8"
             >
               {project.title}
             </motion.h2>
@@ -81,7 +81,7 @@ export default function ProjectSlide({ project, index }: { project: typeof portf
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
           className="hidden md:flex justify-end"
         >
-          <span className="text-6xl md:text-7xl lg:text-8xl whitespace-nowrap font-extrabold tracking-tighter text-ink/90 leading-none">
+          <span className="text-5xl md:text-7xl lg:text-8xl whitespace-nowrap font-extrabold tracking-tighter text-ink/90 leading-none">
             <CountUp value={kpi.value} prefix={kpi.prefix} suffix={kpi.suffix} />
           </span>
         </motion.div>
