@@ -27,7 +27,7 @@ export default function HorizontalSite() {
   const x = useTransform(scrollYProgress, (v) => `${-v * (N - 1) * 100}vw`);
 
   return (
-    <div ref={containerRef} style={{ height: `${N * 100}vh` }} className="relative bg-paper">
+    <div ref={containerRef} style={{ height: `${N * 115}vh` }} className="relative bg-paper">
       <div className="sticky top-0 h-screen w-screen overflow-hidden">
         <motion.div style={{ x }} className="flex h-full w-max">
           <div className="w-screen h-full shrink-0"><Hero /></div>
