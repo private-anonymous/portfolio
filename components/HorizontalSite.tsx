@@ -30,14 +30,14 @@ export default function HorizontalSite() {
     <div ref={containerRef} style={{ height: `${N * 115}vh` }} className="relative bg-paper">
       <div className="sticky top-0 h-screen w-screen overflow-hidden">
         <motion.div style={{ x }} className="flex h-full w-max">
-          <div className="w-screen h-full shrink-0"><Hero /></div>
+          <div className="w-screen h-full shrink-0 overflow-hidden"><Hero /></div>
           {portfolio.projects.map((p, i) => (
-            <div key={i} className="w-screen h-full shrink-0"><ProjectSlide project={p} index={i} /></div>
+            <div key={i} className="w-screen h-full shrink-0 overflow-hidden"><ProjectSlide project={p} index={i} /></div>
           ))}
-          <div className="w-screen h-full shrink-0"><Superpower /></div>
-          <div className="w-screen h-full shrink-0"><About /></div>
-          <div className="w-screen h-full shrink-0"><Life /></div>
-          <div className="w-screen h-full shrink-0"><Contact /></div>
+          <div className="w-screen h-full shrink-0 overflow-hidden"><Superpower /></div>
+          <div className="w-screen h-full shrink-0 overflow-hidden"><About /></div>
+          <div className="w-screen h-full shrink-0 overflow-hidden"><Life /></div>
+          <div className="w-screen h-full shrink-0 overflow-hidden"><Contact /></div>
         </motion.div>
       </div>
     </div>

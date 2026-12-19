@@ -67,8 +67,6 @@ export const portfolio = {
       "💼 Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua",
       "☕ Ut enim ad minim veniam, quis nostrud exercitation ullamco",
       "🎯 Duis aute irure dolor in reprehenderit in voluptate velit esse",
-      "🎨 Cillum dolore eu fugiat nulla pariatur excepteur sint occaecat",
-      "🚀 Cupidatat non proident, sunt in culpa qui officia deserunt"
     ]
   },
   experiences: [

@@ -19,8 +19,8 @@ function parseKpi(kpi: string) {
 export default function ProjectSlide({ project, index }: { project: typeof portfolio.projects[0]; index: number }) {
   const kpi = parseKpi(project.kpi);
   return (
-    <section className="w-full h-full flex items-center px-8 md:px-24 bg-paper">
-      <div className="max-w-6xl mx-auto w-full h-full flex flex-col justify-center py-10">
+    <section className="w-full h-full flex items-center px-5 md:px-24 bg-paper">
+      <div className="max-w-6xl mx-auto w-full h-full flex flex-col justify-center py-6 md:py-10">
         <div className="grid md:grid-cols-2 gap-12 items-center">
         <div>
           <motion.p

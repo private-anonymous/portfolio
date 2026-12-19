@@ -6,8 +6,8 @@ import LoremFiller from "./LoremFiller";
 
 export default function Life() {
   return (
-    <section className="w-full h-full flex items-center px-8 md:px-24 bg-paper border-l border-line">
-      <div className="max-w-6xl w-full h-full flex flex-col justify-center py-10">
+    <section className="w-full h-full flex items-center px-5 md:px-24 bg-paper border-l border-line">
+      <div className="max-w-6xl w-full h-full flex flex-col justify-center py-6 md:py-10">
         <motion.h2
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
