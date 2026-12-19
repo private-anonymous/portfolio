@@ -58,5 +58,5 @@ function Dot({ index, progress }: { index: number; progress: any }) {
   const dist = useTransform(progress, (v: number) => Math.abs(v * (N - 1) - index));
   const scale = useTransform(dist, [0, 1, 2], [1.9, 1, 1]);
   const opacity = useTransform(dist, [0, 1, 2], [1, 0.35, 0.35]);
-  return <motion.span style={{ scale, opacity }} className="w-2 h-2 rounded-full bg-accent" />;
+  return <motion.span style={{ scale, opacity }} className="w-1.5 h-1.5 rounded-full bg-accent" />;
 }
