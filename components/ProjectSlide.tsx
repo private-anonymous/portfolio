@@ -79,7 +79,7 @@ export default function ProjectSlide({ project, index }: { project: typeof portf
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
           className="hidden md:flex justify-end"
         >
-          <span className="text-[10rem] lg:text-[14rem] font-extrabold tracking-tighter text-ink/90 leading-none">
+          <span className="text-7xl md:text-8xl lg:text-9xl whitespace-nowrap font-extrabold tracking-tighter text-ink/90 leading-none">
             <CountUp value={kpi.value} prefix={kpi.prefix} suffix={kpi.suffix} />
           </span>
         </motion.div>

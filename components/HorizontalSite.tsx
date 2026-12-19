@@ -32,7 +32,7 @@ export default function HorizontalSite() {
   });
 
   return (
-    <div ref={containerRef} style={{ height: `${N * 160}vh` }} className="relative bg-[#E8E6E1]">
+    <div ref={containerRef} style={{ height: `${N * 240}vh` }} className="relative bg-[#E8E6E1]">
       <div className="sticky top-0 h-screen w-screen overflow-hidden">
         <motion.div style={{ x: useTransform(x, (v) => `${v}vw`) }} className="flex h-full w-max">
           <Slide index={0} progress={scrollYProgress}><Hero /></Slide>
