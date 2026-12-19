@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef } from "react";
+import Link from "next/link";
 import { motion, useScroll, useTransform } from "framer-motion";
 import Hero from "./Hero";
 import ProjectSlide from "./ProjectSlide";
@@ -41,7 +42,20 @@ export default function HorizontalSite() {
           <div className="w-screen h-full shrink-0 overflow-hidden"><Life /></div>
           <div className="w-screen h-full shrink-0 overflow-hidden"><Contact /></div>
         </motion.div>
+
+        <div className="absolute bottom-5 left-1/2 -translate-x-1/2 flex gap-2.5 z-50">
+          {slideIds.map((id, i) => (
+            <Dot key={id} index={i} progress={scrollYProgress} />
+          ))}
+        </div>
       </div>
     </div>
   );
+}
+
+function Dot({ index, progress }: { index: number; progress: any }) {
+  const dist = useTransform(progress, (v: number) => Math.abs(v * (N - 1) - index));
+  const scale = useTransform(dist, [0, 1, 2], [1.9, 1, 1]);
+  const opacity = useTransform(dist, [0, 1, 2], [1, 0.35, 0.35]);
+  return <motion.span style={{ scale, opacity }} className="w-2 h-2 rounded-full bg-accent" />;
 }
