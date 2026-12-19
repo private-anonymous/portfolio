@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { motion, useScroll, useTransform, useSpring, type MotionValue } from "framer-motion";
 import Hero from "./Hero";
 import ProjectSlide from "./ProjectSlide";
@@ -20,6 +20,18 @@ const slideIds = [
 ];
 
 const N = slideIds.length;
+
+function useMediaQuery(query: string) {
+  const [matches, setMatches] = useState(false);
+  useEffect(() => {
+    const mq = window.matchMedia(query);
+    setMatches(mq.matches);
+    const fn = (e: MediaQueryListEvent) => setMatches(e.matches);
+    mq.addEventListener("change", fn);
+    return () => mq.removeEventListener("change", fn);
+  }, [query]);
+  return matches;
+}
 
 export default function HorizontalSite() {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -59,9 +71,10 @@ function Slide({ index, progress, children }: { index: number; progress: MotionV
   const dist = useTransform(progress, (v: number) => Math.abs(v * (N - 1) - index));
   const scale = useTransform(dist, [0, 1, 2], [1, 0.95, 0.92]);
   const opacity = useTransform(dist, [0, 1, 2.5], [1, 0.55, 0.3]);
+  const mobile = useMediaQuery("(max-width: 767px)");
 
   return (
-    <motion.div style={{ scale, opacity }} className="w-screen h-full shrink-0 flex items-center justify-center px-4 md:px-10">
+    <motion.div style={mobile ? {} : { scale, opacity }} className="w-screen h-full shrink-0 flex items-center justify-center px-4 md:px-10">
       <div className="w-full max-w-5xl h-[68vh] rounded-3xl bg-paper border border-ink/10 shadow-[0_24px_70px_-20px_rgba(0,0,0,0.35)] overflow-hidden">
         <div className="w-full h-full overflow-y-auto">{children}</div>
       </div>
