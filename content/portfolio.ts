@@ -18,12 +18,11 @@ export const portfolio = {
   projects: [
     {
       title: "Café Luna",
-      image: "/images/cas-1.gif",
       type: "B2C · Startup",
       kpi: "+180%",
       kpiLabel: "lorem ipsum dolor",
       description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      image: "/images/project-1.jpg",
+      image: "/images/cas-1.gif",
       tags: ["Branding", "Social Media", "Stratégie"]
     },
     {
