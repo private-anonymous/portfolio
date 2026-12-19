@@ -45,7 +45,7 @@ export default function HorizontalSite() {
 
       </div>
 
-      <div className="fixed left-1/2 -translate-x-1/2 flex gap-2.5 z-[60]" style={{ bottom: "calc(80px + env(safe-area-inset-bottom))" }}>
+      <div className="fixed left-1/2 -translate-x-1/2 flex gap-2.5 z-[60]" style={{ bottom: "calc(28px + env(safe-area-inset-bottom))" }}>
         {slideIds.map((id, i) => (
           <Dot key={id} index={i} progress={scrollYProgress} />
         ))}
