@@ -8,9 +8,8 @@ export default function About() {
     <section id="about" className="w-full h-full flex items-center justify-center px-5 md:px-24 bg-paper overflow-hidden">
       <div className="max-w-3xl mx-auto w-full">
         <motion.h2
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7 }}
           className="text-3xl md:text-6xl font-extrabold tracking-tighter mb-10"
         >
@@ -19,11 +18,10 @@ export default function About() {
         {portfolio.about.paragraphs.map((p, i) => (
           <motion.p
             key={i}
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 * (i + 1) }}
-            className="text-lg md:text-xl text-ink/70 leading-relaxed mb-6"
+            className="text-base md:text-lg text-ink/70 leading-relaxed mb-4"
           >
             {p}
           </motion.p>

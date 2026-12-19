@@ -8,9 +8,8 @@ export default function Life() {
     <section className="w-full h-full flex items-center justify-center px-5 md:px-24 bg-paper overflow-hidden">
       <div className="max-w-6xl w-full w-full">
         <motion.h2
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7 }}
           className="text-3xl md:text-6xl font-extrabold tracking-tighter mb-10"
         >
@@ -19,13 +18,12 @@ export default function Life() {
         </motion.h2>
         <motion.ul
           initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
+          animate={{ opacity: 1 }}
           transition={{ duration: 0.7, delay: 0.15 }}
           className="space-y-4"
         >
           {portfolio.life.facts.map((fact) => (
-            <li key={fact} className="text-lg text-ink/80 border-b border-line pb-4">{fact}</li>
+            <li key={fact} className="text-base md:text-lg text-ink/80 border-b border-line pb-4">{fact}</li>
           ))}
         </motion.ul>
       </div>
