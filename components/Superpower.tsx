@@ -6,8 +6,8 @@ import { portfolio } from "@/content/portfolio";
 export default function Superpower() {
   const s = portfolio.superpower;
   return (
-    <section id="superpower" className="py-24 md:py-32 px-6 bg-paper border-t border-line">
-      <div className="max-w-5xl mx-auto">
+    <section id="superpower" className="w-full h-full flex items-center px-8 md:px-24 bg-paper">
+      <div className="max-w-6xl w-full">
         <motion.p
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}

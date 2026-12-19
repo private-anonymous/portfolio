@@ -5,7 +5,7 @@ import { portfolio } from "@/content/portfolio";
 
 export default function About() {
   return (
-    <section id="about" className="py-24 md:py-32 px-6 bg-paper border-t border-line">
+    <section id="about" className="w-full h-full flex items-center px-8 md:px-24 bg-paper">
       <div className="max-w-3xl mx-auto">
         <motion.h2
           initial={{ opacity: 0, y: 24 }}

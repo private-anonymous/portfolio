@@ -9,8 +9,8 @@ export default function Hero() {
   const opacity = useTransform(scrollYProgress, [0, 0.4], [1, 0]);
 
   return (
-    <section id="hero" className="min-h-[90vh] flex flex-col justify-center px-6 bg-paper">
-      <div className="max-w-5xl mx-auto w-full pt-24">
+    <section id="hero" className="w-full h-full flex flex-col justify-center px-8 md:px-24 bg-paper">
+      <div className="max-w-6xl">
         <motion.div style={{ y: yTitle, opacity }}>
         <motion.p
           initial={{ opacity: 0, y: 16 }}

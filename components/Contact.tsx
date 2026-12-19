@@ -5,7 +5,7 @@ import { portfolio } from "@/content/portfolio";
 
 export default function Contact() {
   return (
-    <section id="contact" className="py-28 md:py-40 px-6 bg-paper border-t border-line text-center">
+    <section id="contact" className="w-full h-full flex flex-col items-center justify-center px-8 bg-paper text-center">
       <motion.h2
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}

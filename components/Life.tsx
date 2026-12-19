@@ -5,8 +5,8 @@ import { portfolio } from "@/content/portfolio";
 
 export default function Life() {
   return (
-    <section className="py-24 px-6 bg-paper border-t border-line">
-      <div className="max-w-5xl mx-auto">
+    <section className="w-full h-full flex items-center px-8 md:px-24 bg-paper border-l border-line">
+      <div className="max-w-6xl w-full">
         <motion.h2
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
