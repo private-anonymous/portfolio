@@ -28,7 +28,7 @@ export default function SlidePage({ params }: { params: { id: string } }) {
   if (params.id === "hero") content = <Hero />;
   else if (params.id.startsWith("project-")) {
     const i = parseInt(params.id.split("-")[1]);
-    content = <ProjectSlide project={portfolio.projects[i]} index={i} />;
+    content = <ProjectSlide project={portfolio.projects[i]} index={i} standalone />;
   }
   else if (params.id === "superpower") content = <Superpower />;
   else if (params.id === "about") content = <About />;
@@ -36,13 +36,13 @@ export default function SlidePage({ params }: { params: { id: string } }) {
   else content = <Contact />;
 
   return (
-    <main className="min-h-screen bg-paper">
-      <div className="fixed top-4 left-4 z-50">
+    <main className="min-h-screen bg-paper flex flex-col">
+      <div className="px-5 pt-5 md:px-24 md:pt-8">
         <Link href="/" className="text-sm font-medium text-mute hover:text-ink underline underline-offset-4">
           ← Retour au défilement
         </Link>
       </div>
-      <div className="min-h-screen">{content}</div>
+      <div className="flex-1 min-h-[calc(100vh-80px)]">{content}</div>
     </main>
   );
 }

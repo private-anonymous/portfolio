@@ -17,7 +17,7 @@ function parseKpi(kpi: string) {
   };
 }
 
-export default function ProjectSlide({ project, index }: { project: typeof portfolio.projects[0]; index: number }) {
+export default function ProjectSlide({ project, index, standalone = false }: { project: typeof portfolio.projects[0]; index: number; standalone?: boolean }) {
   const kpi = parseKpi(project.kpi);
   return (
     <Slide>
@@ -43,11 +43,13 @@ export default function ProjectSlide({ project, index }: { project: typeof portf
         <a href="#contact" className="text-sm font-medium underline underline-offset-4 hover:text-accent transition-colors">
           Comment j&apos;ai fait
         </a>
-        <Link href={`/slide/project-${index}`} className="text-xs text-mute underline underline-offset-4 hover:text-accent">
-          Page dédiée ↗
-        </Link>
+        {!standalone && (
+          <Link href={`/slide/project-${index}`} className="text-xs text-mute underline underline-offset-4 hover:text-accent">
+            Page dédiée ↗
+          </Link>
+        )}
       </div>
-      <div className="mt-8 text-5xl md:text-8xl font-extrabold tracking-tighter text-ink/90 whitespace-nowrap">
+      <div className="mt-8 text-5xl md:text-7xl font-extrabold tracking-tighter text-ink/90 whitespace-nowrap">
         <CountUp value={kpi.value} prefix={kpi.prefix} suffix={kpi.suffix} />
       </div>
     </Slide>
